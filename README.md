@@ -35,31 +35,39 @@
   <!-- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kittupriyatham&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true&theme=dark" /> -->
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kittupriyatham&show_icons=true&hide_border=true&layout=compact&langs_count=10&theme=dark&hide=Jupyter%20Notebook"/>
 
-  <summary><b>⏱️ WakaTime Analytics</b></summary>
+  <summary><b>⏱️ WakaTime Analytics</b> <a href="https://wakatime.potluri-krishna-priyatham.tech">(Live Dashboard)</a></summary>
   <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-activity-light.svg" />
-    <img alt="WakaTime 365-Day Activity" src="./assets/wakatime-activity-dark.svg" width="100%" />
-  </picture>
+  <a href="https://wakatime.potluri-krishna-priyatham.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-activity.svg?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-activity.svg?theme=light" />
+      <img alt="WakaTime 365-Day Activity" src="https://wakatime.potluri-krishna-priyatham.tech/wakatime-activity.svg?theme=dark" width="100%" />
+    </picture>
+  </a>
   <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-coding-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-coding-light.svg" />
-    <img alt="WakaTime Coding Languages and Editors" src="./assets/wakatime-coding-dark.svg" width="100%" />
-  </picture>
+  <a href="https://wakatime.potluri-krishna-priyatham.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-coding.svg?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-coding.svg?theme=light" />
+      <img alt="WakaTime Coding Languages and Editors" src="https://wakatime.potluri-krishna-priyatham.tech/wakatime-coding.svg?theme=dark" width="100%" />
+    </picture>
+  </a>
   <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-projects-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-projects-light.svg" />
-    <img alt="WakaTime Project Sprint Swimlanes" src="./assets/wakatime-projects-dark.svg" width="100%" />
-  </picture>
+  <a href="https://wakatime.potluri-krishna-priyatham.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-projects.svg?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-projects.svg?theme=light" />
+      <img alt="WakaTime Project Sprint Swimlanes" src="https://wakatime.potluri-krishna-priyatham.tech/wakatime-projects.svg?theme=dark" width="100%" />
+    </picture>
+  </a>
   <br /><br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-ai-weekday-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-ai-weekday-light.svg" />
-    <img alt="WakaTime Weekday Intensity and AI Assistance" src="./assets/wakatime-ai-weekday-dark.svg" width="100%" />
-  </picture>
+  <a href="https://wakatime.potluri-krishna-priyatham.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-ai-weekday.svg?theme=dark" />
+      <source media="(prefers-color-scheme: light)" srcset="https://wakatime.potluri-krishna-priyatham.tech/wakatime-ai-weekday.svg?theme=light" />
+      <img alt="WakaTime Weekday Intensity and AI Assistance" src="https://wakatime.potluri-krishna-priyatham.tech/wakatime-ai-weekday.svg?theme=dark" width="100%" />
+    </picture>
+  </a>
   <br /><br />
 
 Credit: [kittupriyatham](https://github.com/kittupriyatham)

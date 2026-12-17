@@ -1,9 +1,8 @@
 name: Update WakaTime Charts
 
 on:
-  schedule:
-    # Daily at 01:15 UTC (06:45 IST)
-    - cron: "15 1 * * *"
+  # Schedule disabled — live charts are now served 24/365 by Cloudflare Worker
+  # (https://wakatime.potluri-krishna-priyatham.tech). Manual trigger kept as fallback.
   workflow_dispatch:
 
 permissions:
