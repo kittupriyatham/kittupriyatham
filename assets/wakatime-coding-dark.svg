@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-label="WakaTime Languages and Editors Breakdown">
+<title>WakaTime Languages and Editors Breakdown</title>
+<rect x="0.5" y="0.5" width="899" height="289" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+<text x="24.0" y="30.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Coding Languages &amp; Editors (Excl. Browsing Noise)</text>
+<text x="24.0" y="49.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" text-anchor="start">Excludes &quot;Other&quot; (352.2h, mostly Chrome URLs) and Chrome (352.6h) so IDE &amp; AI coding remain legible</text>
+<line x1="482" y1="68" x2="482" y2="254" stroke="#21262d" stroke-width="1"/>
+<text x="24.0" y="78.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="start">LANGUAGES · MANUAL VS AI</text>
+<text x="128.0" y="103.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">TypeScript</text>
+<rect x="136.0" y="92" width="232.0" height="13" fill="#60a5fa" rx="1.5"/>
+<text x="374.0" y="103.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">3h 55m (51%)</text>
+<text x="128.0" y="123.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Python</text>
+<rect x="136.0" y="112" width="55.2" height="13" fill="#60a5fa" rx="1.5"/>
+<rect x="191.2" y="112" width="19.5" height="13" fill="#6e7681" rx="1.5"/>
+<text x="216.7" y="123.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">1h 16m (17%)</text>
+<text x="128.0" y="143.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">YAML</text>
+<rect x="136.0" y="132" width="47.5" height="13" fill="#60a5fa" rx="1.5"/>
+<text x="189.5" y="143.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">48m (10%)</text>
+<text x="128.0" y="163.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Markdown</text>
+<rect x="136.0" y="152" width="17.9" height="13" fill="#60a5fa" rx="1.5"/>
+<rect x="153.9" y="152" width="27.1" height="13" fill="#6e7681" rx="1.5"/>
+<text x="186.9" y="163.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">46m (10%)</text>
+<text x="128.0" y="183.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">JSON</text>
+<rect x="136.0" y="172" width="1.5" height="13" fill="#fbbf24" rx="1.5"/>
+<rect x="137.5" y="172" width="20.9" height="13" fill="#6e7681" rx="1.5"/>
+<text x="164.4" y="183.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">21m (5%)</text>
+<text x="128.0" y="203.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">CSS</text>
+<rect x="136.0" y="192" width="13.5" height="13" fill="#6e7681" rx="1.5"/>
+<text x="155.5" y="203.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">14m (3%)</text>
+<text x="128.0" y="223.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Text</text>
+<rect x="136.0" y="212" width="11.2" height="13" fill="#6e7681" rx="1.5"/>
+<text x="153.2" y="223.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">11m (2%)</text>
+<text x="128.0" y="243.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Bash</text>
+<rect x="136.0" y="232" width="8.0" height="13" fill="#6e7681" rx="1.5"/>
+<text x="150.0" y="243.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">8m (2%)</text>
+<rect x="24" y="264" width="9" height="9" rx="2" fill="#60a5fa"/>
+<text x="37.0" y="272.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" text-anchor="start">Manual</text>
+<rect x="92" y="264" width="9" height="9" rx="2" fill="#fbbf24"/>
+<text x="105.0" y="272.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" text-anchor="start">AI coding</text>
+<rect x="168" y="264" width="9" height="9" rx="2" fill="#6e7681"/>
+<text x="181.0" y="272.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="400" text-anchor="start">Unclassified</text>
+<text x="502.0" y="78.0" fill="#8b949e" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="start">EDITORS &amp; CLI AGENTS (EXCL. CHROME)</text>
+<text x="630.0" y="106.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Antigravity</text>
+<rect x="638" y="95" width="152.0" height="14" fill="#60a5fa" rx="2"/>
+<text x="796.0" y="106.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">3h 28m (46%)</text>
+<text x="630.0" y="130.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Sublime Text</text>
+<rect x="638" y="119" width="143.4" height="14" fill="#60a5fa" rx="2"/>
+<text x="787.4" y="130.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">3h 17m (44%)</text>
+<text x="630.0" y="154.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Claude Code</text>
+<rect x="638" y="143" width="23.6" height="14" fill="#fbbf24" rx="2"/>
+<text x="667.6" y="154.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">32m (7%)</text>
+<text x="630.0" y="178.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">WindowsTerminalHost</text>
+<rect x="638" y="167" width="7.8" height="14" fill="#60a5fa" rx="2"/>
+<text x="651.8" y="178.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">11m (2%)</text>
+<text x="630.0" y="202.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">MicrosoftExcel</text>
+<rect x="638" y="191" width="2.0" height="14" fill="#60a5fa" rx="2"/>
+<text x="646.0" y="202.0" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="start">1m (0%)</text>
+<rect x="502" y="232" width="374" height="34" rx="7" fill="#161b22" stroke="#30363d"/>
+<text x="516.0" y="253.0" fill="#c9d1d9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" text-anchor="start">Coding: 2h 56m  ·  AI Coding: 4h 15m  ·  Docs: 18m</text>
+</svg>

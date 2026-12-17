@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="248" viewBox="0 0 900 248" role="img" aria-label="WakaTime Weekday Rhythm and AI vs Human Line Changes">
+<title>WakaTime Weekday Rhythm and AI vs Human Line Changes</title>
+<rect x="0.5" y="0.5" width="899" height="247" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<text x="24.0" y="30.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">Weekday Intensity &amp; AI Assistance</text>
+<text x="24.0" y="49.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" text-anchor="start">Active-day average avoids diluting sprint days with 0-hour weeks; AI metrics reflect reported 2026 telemetry</text>
+<line x1="478" y1="68" x2="478" y2="226" stroke="#eaeef2" stroke-width="1"/>
+<text x="24.0" y="78.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="start">WEEKDAY ACTIVE-DAY AVERAGE (HOURS)</text>
+<line x1="48" y1="204.0" x2="450" y2="204.0" stroke="#d0d7de" stroke-width="1"/>
+<text x="41.0" y="207.5" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" text-anchor="end">0h</text>
+<line x1="48" y1="150.0" x2="450" y2="150.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="41.0" y="153.5" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" text-anchor="end">3h</text>
+<line x1="48" y1="96.0" x2="450" y2="96.0" stroke="#eaeef2" stroke-width="1"/>
+<text x="41.0" y="99.5" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" font-weight="400" text-anchor="end">6h</text>
+<rect x="61.7" y="136.5" width="30" height="67.5" rx="3" fill="#1d4ed8"/>
+<text x="76.7" y="131.5" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">3.7h</text>
+<text x="76.7" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Mon</text>
+<text x="76.7" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=12</text>
+<rect x="119.1" y="142.4" width="30" height="61.6" rx="3" fill="#1d4ed8"/>
+<text x="134.1" y="137.4" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">3.4h</text>
+<text x="134.1" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Tue</text>
+<text x="134.1" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=14</text>
+<rect x="176.6" y="110.0" width="30" height="94.0" rx="3" fill="#1d4ed8"/>
+<text x="191.6" y="105.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">5.2h</text>
+<text x="191.6" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Wed</text>
+<text x="191.6" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=12</text>
+<rect x="234.0" y="107.9" width="30" height="96.1" rx="3" fill="#b45309"/>
+<text x="249.0" y="102.9" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">5.3h</text>
+<text x="249.0" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Thu</text>
+<text x="249.0" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=15</text>
+<rect x="291.4" y="120.1" width="30" height="83.9" rx="3" fill="#1d4ed8"/>
+<text x="306.4" y="115.1" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">4.7h</text>
+<text x="306.4" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Fri</text>
+<text x="306.4" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=13</text>
+<rect x="348.9" y="150.1" width="30" height="53.9" rx="3" fill="#1d4ed8"/>
+<text x="363.9" y="145.1" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">3.0h</text>
+<text x="363.9" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Sat</text>
+<text x="363.9" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=14</text>
+<rect x="406.3" y="168.1" width="30" height="35.9" rx="3" fill="#1d4ed8"/>
+<text x="421.3" y="163.1" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="600" text-anchor="middle">2.0h</text>
+<text x="421.3" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="500" text-anchor="middle">Sun</text>
+<text x="421.3" y="231.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="8.5" font-weight="400" text-anchor="middle">n=11</text>
+<text x="502.0" y="78.0" fill="#57606a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="700" text-anchor="start">AI VS HUMAN CODE CHANGES (365 DAYS)</text>
+<text x="602.0" y="108.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">AI additions</text>
+<rect x="612" y="97" width="200.0" height="14" rx="2.5" fill="#b45309"/>
+<text x="819.0" y="108.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="start">1,168</text>
+<text x="602.0" y="132.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">AI deletions</text>
+<rect x="612" y="121" width="62.2" height="14" rx="2.5" fill="#d97706"/>
+<text x="681.2" y="132.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="start">363</text>
+<text x="602.0" y="156.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Human additions</text>
+<rect x="612" y="145" width="21.6" height="14" rx="2.5" fill="#1d4ed8"/>
+<text x="640.6" y="156.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="start">126</text>
+<text x="602.0" y="180.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="500" text-anchor="end">Human deletions</text>
+<rect x="612" y="169" width="2.0" height="14" rx="2.5" fill="#64748b"/>
+<text x="621.0" y="180.0" fill="#0f172a" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" font-weight="600" text-anchor="start">10</text>
+<rect x="502" y="198" width="374" height="34" rx="7" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="516.0" y="219.0" fill="#334155" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" text-anchor="start">28 sessions  ·  1.44M in / 19.5K out tokens  ·  ~$3.48 est.</text>
+</svg>

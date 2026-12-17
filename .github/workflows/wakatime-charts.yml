@@ -1,0 +1,41 @@
+name: Update WakaTime Charts
+
+on:
+  schedule:
+    # Daily at 01:15 UTC (06:45 IST)
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  charts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate WakaTime SVG charts
+        env:
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+          # Optional: comma-separated project names to hide from public charts
+          EXCLUDE_PROJECTS: ${{ vars.WAKATIME_EXCLUDE_PROJECTS }}
+        run: python scripts/generate_wakatime_charts.py
+
+      - name: Commit updated charts
+        run: |
+          if git diff --quiet -- assets/wakatime-*.svg && [ -z "$(git ls-files --others --exclude-standard assets/wakatime-*.svg)" ]; then
+            echo "No chart changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/wakatime-*.svg
+          git commit -m "chore: update WakaTime SVG charts [skip ci]"
+          git push

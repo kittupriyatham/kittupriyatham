@@ -7,12 +7,13 @@
 
 **About Me!**
 
-- 👨🏽‍💻 I am currently a CSE Undergrad student at KL University
-- 🌱 I am currently exploring Machine Learning and Web Development and how to integrate them.
-- 🤔 My interest lies in Web Development and Machine Learning.
-- 💬 Ask me about anything, I'd love to answer!
+- 👨🏽‍💻 I am currently a PhD Researcher in Computer Science and Engineering at SRM University-AP, specializing in Quantum Computing and AI Systems.
+- 🏢 Previously, I worked as a Deputy Engineer at Bharat Electronics Limited (BEL) and completed my B.Tech in CSE at KL University.
+- 🌱 I am currently exploring Quantum Machine Learning (QML), autonomous AI agents, and how to build seamless systems around them.
+- 🤔 My interests lie in Quantum Computing, AI/ML, and Full-Stack / Systems Engineering.
+- 💬 Ask me about quantum algorithms, AI agents, or full-stack dev—I'd love to answer!
 - 📫 Email me at [kittu.priyatham@gmail.com](mailto:kittu.priyatham@gmail.com).
-- 📝 Checkout my [Resume](https://potlurikrishnapriyatham.azurewebsites.net/resume).
+- 📝 Check out my Portfolio & [Resume](https://potlurikrishnapriyatham.azurewebsites.net/resume).
 
 <img align="right" alt="GIF" width="320" height="320" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif" />
 
@@ -36,7 +37,33 @@
   <br />
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=kittupriyatham&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true&theme=dark" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kittupriyatham&show_icons=true&hide_border=true&layout=compact&langs_count=10&theme=dark&hide=Jupyter%20Notebook"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/wakatime?username=be10d827-91e3-48c5-8d39-df5f7474e9c4"/>
+
+  <summary><b>⏱️ WakaTime Analytics</b></summary>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-activity-light.svg" />
+    <img alt="WakaTime 365-Day Activity" src="./assets/wakatime-activity-dark.svg" width="100%" />
+  </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-coding-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-coding-light.svg" />
+    <img alt="WakaTime Coding Languages and Editors" src="./assets/wakatime-coding-dark.svg" width="100%" />
+  </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-projects-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-projects-light.svg" />
+    <img alt="WakaTime Project Sprint Swimlanes" src="./assets/wakatime-projects-dark.svg" width="100%" />
+  </picture>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wakatime-ai-weekday-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wakatime-ai-weekday-light.svg" />
+    <img alt="WakaTime Weekday Intensity and AI Assistance" src="./assets/wakatime-ai-weekday-dark.svg" width="100%" />
+  </picture>
+  <br /><br />
 
   <summary><b>☄️ Github Streaks</b></summary>
   <br />
